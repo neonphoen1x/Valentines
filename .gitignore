@@ -49,3 +49,5 @@ coverage/
 *.pem
 *.key
 *.cert
+
+.github/copilot-instructions.md
