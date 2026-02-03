@@ -1,0 +1,17 @@
+{
+  "name": "valentines",
+  "version": "1.0.0",
+  "description": "Simple Valentine single-page site served by Express",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.3"
+  }
+}

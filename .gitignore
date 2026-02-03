@@ -1,0 +1,51 @@
+# Dependencies
+node_modules/
+
+# Environment Variables
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Build Outputs
+dist/
+build/
+out/
+
+# Cache
+.cache/
+.next/
+.nuxt/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Test Coverage
+coverage/
+
+# Package Manager Lock Files (keep one, ignore the rest)
+# Uncomment the one you are NOT using:
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# Secrets & Keys
+*.pem
+*.key
+*.cert
